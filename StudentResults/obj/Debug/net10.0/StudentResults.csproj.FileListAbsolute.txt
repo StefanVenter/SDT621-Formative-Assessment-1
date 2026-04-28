@@ -1,0 +1,14 @@
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\bin\Debug\net10.0\StudentResults.exe
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\bin\Debug\net10.0\StudentResults.deps.json
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\bin\Debug\net10.0\StudentResults.runtimeconfig.json
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\bin\Debug\net10.0\StudentResults.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\bin\Debug\net10.0\StudentResults.pdb
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\StudentResults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\StudentResults.AssemblyInfoInputs.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\StudentResults.AssemblyInfo.cs
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\StudentResults.csproj.CoreCompileInputs.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\StudentResults.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\refint\StudentResults.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\StudentResults.pdb
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\StudentResults.genruntimeconfig.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\StudentResults\obj\Debug\net10.0\ref\StudentResults.dll

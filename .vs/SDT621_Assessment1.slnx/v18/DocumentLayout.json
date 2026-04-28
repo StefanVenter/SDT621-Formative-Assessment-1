@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|c:\\users\\vente\\source\\repos\\sdt621_assessment1\\homeaffairsdigitalidentityprocessor\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|solutionrelative:homeaffairsdigitalidentityprocessor\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|c:\\users\\vente\\source\\repos\\sdt621_assessment1\\homeaffairsdigitalidentityprocessor\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|solutionrelative:homeaffairsdigitalidentityprocessor\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|c:\\users\\vente\\source\\repos\\sdt621_assessment1\\homeaffairsdigitalidentityprocessor\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|solutionrelative:homeaffairsdigitalidentityprocessor\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|c:\\users\\vente\\source\\repos\\sdt621_assessment1\\homeaffairsdigitalidentityprocessor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|solutionrelative:homeaffairsdigitalidentityprocessor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|c:\\users\\vente\\source\\repos\\sdt621_assessment1\\homeaffairsdigitalidentityprocessor\\citizenprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636061EB-B0C7-D43D-D831-A6DE4E264D48}|HomeAffairsDigitalIdentityProcessor\\HomeAffairsDigitalIdentityProcessor.csproj|solutionrelative:homeaffairsdigitalidentityprocessor\\citizenprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\Form1.cs",
+              "RelativeDocumentMoniker": "HomeAffairsDigitalIdentityProcessor\\Form1.cs",
+              "ToolTip": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\Form1.cs [Design]",
+              "RelativeToolTip": "HomeAffairsDigitalIdentityProcessor\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:05:43.028Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\Program.cs",
+              "RelativeDocumentMoniker": "HomeAffairsDigitalIdentityProcessor\\Program.cs",
+              "ToolTip": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\Program.cs",
+              "RelativeToolTip": "HomeAffairsDigitalIdentityProcessor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:04:58.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "HomeAffairsDigitalIdentityProcessor\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\Form1.Designer.cs",
+              "RelativeToolTip": "HomeAffairsDigitalIdentityProcessor\\Form1.Designer.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAgwLYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:53:57.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\Form1.cs",
+              "RelativeDocumentMoniker": "HomeAffairsDigitalIdentityProcessor\\Form1.cs",
+              "ToolTip": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\Form1.cs",
+              "RelativeToolTip": "HomeAffairsDigitalIdentityProcessor\\Form1.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAhwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:32:55.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CitizenProfile.cs",
+              "DocumentMoniker": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\CitizenProfile.cs",
+              "RelativeDocumentMoniker": "HomeAffairsDigitalIdentityProcessor\\CitizenProfile.cs",
+              "ToolTip": "C:\\Users\\vente\\source\\repos\\SDT621_Assessment1\\HomeAffairsDigitalIdentityProcessor\\CitizenProfile.cs",
+              "RelativeToolTip": "HomeAffairsDigitalIdentityProcessor\\CitizenProfile.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:22:28.536Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

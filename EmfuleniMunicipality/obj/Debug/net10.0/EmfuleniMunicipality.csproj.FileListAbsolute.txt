@@ -1,0 +1,14 @@
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\bin\Debug\net10.0\EmfuleniMunicipality.exe
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\bin\Debug\net10.0\EmfuleniMunicipality.deps.json
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\bin\Debug\net10.0\EmfuleniMunicipality.runtimeconfig.json
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\bin\Debug\net10.0\EmfuleniMunicipality.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\bin\Debug\net10.0\EmfuleniMunicipality.pdb
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\EmfuleniMunicipality.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\EmfuleniMunicipality.AssemblyInfoInputs.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\EmfuleniMunicipality.AssemblyInfo.cs
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\EmfuleniMunicipality.csproj.CoreCompileInputs.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\EmfuleniMunicipality.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\refint\EmfuleniMunicipality.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\EmfuleniMunicipality.pdb
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\EmfuleniMunicipality.genruntimeconfig.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\EmfuleniMunicipality\obj\Debug\net10.0\ref\EmfuleniMunicipality.dll

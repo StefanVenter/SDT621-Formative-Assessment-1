@@ -1,0 +1,16 @@
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.Form1.resources
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.csproj.GenerateResource.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.AssemblyInfoInputs.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.AssemblyInfo.cs
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.csproj.CoreCompileInputs.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\bin\Debug\net10.0-windows\FavouriteLanguages.exe
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\bin\Debug\net10.0-windows\FavouriteLanguages.deps.json
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\bin\Debug\net10.0-windows\FavouriteLanguages.runtimeconfig.json
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\bin\Debug\net10.0-windows\FavouriteLanguages.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\bin\Debug\net10.0-windows\FavouriteLanguages.pdb
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\refint\FavouriteLanguages.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.pdb
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\FavouriteLanguages.genruntimeconfig.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\FavouriteLanguages\obj\Debug\net10.0-windows\ref\FavouriteLanguages.dll

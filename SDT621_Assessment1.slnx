@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="EmfuleniMunicipality/EmfuleniMunicipality.csproj" />
+  <Project Path="FavouriteLanguages/FavouriteLanguages.csproj" />
+  <Project Path="HomeAffairsDigitalIdentityProcessor/HomeAffairsDigitalIdentityProcessor.csproj" />
+  <Project Path="SimpleATM/SimpleATM.csproj" />
+  <Project Path="StudentResults/StudentResults.csproj" />
+</Solution>

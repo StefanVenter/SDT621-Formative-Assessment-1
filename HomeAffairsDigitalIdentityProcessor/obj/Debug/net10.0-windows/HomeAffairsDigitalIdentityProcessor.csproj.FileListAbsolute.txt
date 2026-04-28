@@ -1,0 +1,17 @@
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.Form1.resources
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.Properties.Resources.resources
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.csproj.GenerateResource.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.AssemblyInfoInputs.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.AssemblyInfo.cs
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.csproj.CoreCompileInputs.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\bin\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.exe
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\bin\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.deps.json
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\bin\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.runtimeconfig.json
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\bin\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\bin\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.pdb
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\refint\HomeAffairsDigitalIdentityProcessor.dll
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.pdb
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\HomeAffairsDigitalIdentityProcessor.genruntimeconfig.cache
+C:\Users\vente\source\repos\SDT621_Assessment1\HomeAffairsDigitalIdentityProcessor\obj\Debug\net10.0-windows\ref\HomeAffairsDigitalIdentityProcessor.dll
